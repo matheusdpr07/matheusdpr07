@@ -9,8 +9,7 @@ Building tools, systems and ideas that solve real problems.
 
 # 🚀 About Me
 
-💻 Developer focused on building practical systems and tools.  
-📈 Crypto trader interested in market analysis and automation.  
+💻 Developer focused on building practical systems and tools.    
 ⚙️ Passionate about technology, programming and entrepreneurship.  
 🧠 Always learning and experimenting with new technologies.
 
